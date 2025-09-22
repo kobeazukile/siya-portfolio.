@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siya Mandleleni | Salesforce Administrator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #0070D2 0%, #032D60 100%);
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm fixed w-full z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-xl font-bold text-blue-900">Siya Mandleleni</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="text-gray-700 hover:text-blue-600 transition">About</a>
+                    <a href="#skills" class="text-gray-700 hover:text-blue-600 transition">Skills</a>
+                    <a href="#projects" class="text-gray-700 hover:text-blue-600 transition">Projects</a>
+                    <a href="#contact" class="text-gray-700 hover:text-blue-600 transition">Contact</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="menu-toggle" class="text-gray-700">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white pb-4 px-4 shadow-lg">
+            <a href="#about" class="block py-2 text-gray-700 hover:text-blue-600 transition">About</a>
+            <a href="#skills" class="block py-2 text-gray-700 hover:text-blue-600 transition">Skills</a>
+            <a href="#projects" class="block py-2 text-gray-700 hover:text-blue-600 transition">Projects</a>
+            <a href="#contact" class="block py-2 text-gray-700 hover:text-blue-600 transition">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient pt-24 pb-20 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="md:flex items-center justify-between">
+                <div class="md:w-1/2 mb-10 md:mb-0 flex flex-col items-center" data-aos="fade-right">
+                    <div class="flex items-center gap-8 mb-8">
+                        <img src="images/unnamed.jpg" alt="Siya Mandleleni" class="w-48 h-48 rounded-full object-cover border-4 border-white shadow-lg">
+                        <div class="w-48 h-48 bg-gray-100 rounded-lg overflow-hidden flex items-center justify-center">
+                            <video controls class="w-full h-full object-cover">
+                                <source src="videos/IMG_6094.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                    </div>
+                    <h1 class="text-4xl md:text-5xl font-bold mb-4">Hi, I'm Siya Mandleleni</h1>
+                    <h2 class="text-2xl md:text-3xl font-semibold mb-6">Salesforce Administrator</h2>
+                    <p class="text-lg mb-8">Helping organizations optimize Salesforce to improve efficiency, strengthen customer relationships, and drive business growth.</p>
+                    <div class="flex space-x-4">
+                        <a href="#contact" class="bg-white text-blue-900 px-6 py-3 rounded-lg font-medium hover:bg-gray-100 transition">Get In Touch</a>
+                        <a href="#projects" class="border border-white text-white px-6 py-3 rounded-lg font-medium hover:bg-white hover:text-blue-900 transition">View Work</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4" data-aos="fade-up">About Me</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto mb-6" data-aos="fade-up"></div>
+            </div>
+            <div class="md:flex items-center">
+                <div class="md:w-1/3 flex justify-center mb-8 md:mb-0" data-aos="fade-right">
+                    <img src="images/unnamed.jpg" alt="Siya Mandleleni" class="w-64 h-64 rounded-full object-cover border-4 border-blue-100 shadow-lg">
+                </div>
+                <div class="md:w-2/3 md:pl-16" data-aos="fade-left">
+                    <p class="text-lg text-gray-700 mb-6">
+                        My name is Siya Mandleleni, and I am currently pursuing a career as a Salesforce Administrator. I am developing strong skills in managing Salesforce environments, including user administration, data management, workflow automation, and reporting.
+                    </p>
+                    <p class="text-lg text-gray-700 mb-6">
+                        I am passionate about helping organizations optimize their use of Salesforce to improve efficiency, strengthen customer relationships, and drive business growth.
+                    </p>
+                    <p class="text-lg text-gray-700 mb-8">
+                        As a motivated learner, I am actively building hands-on experience with Salesforce features such as dashboards, security settings, and process automation. My goal is to become a certified Salesforce Administrator and contribute to a dynamic team where I can apply my knowledge, continue learning, and support business success through effective CRM solutions.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <div class="flex items-center bg-gray-100 px-4 py-2 rounded-full">
+                            <i data-feather="user" class="text-blue-600 mr-2"></i>
+                            <span>Salesforce Admin</span>
+                        </div>
+                        <div class="flex items-center bg-gray-100 px-4 py-2 rounded-full">
+                            <i data-feather="target" class="text-blue-600 mr-2"></i>
+                            <span>CRM Specialist</span>
+                        </div>
+                        <div class="flex items-center bg-gray-100 px-4 py-2 rounded-full">
+                            <i data-feather="trending-up" class="text-blue-600 mr-2"></i>
+                            <span>Business Growth</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4" data-aos="fade-up">My Skills</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto mb-6" data-aos="fade-up"></div>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto" data-aos="fade-up">I'm developing expertise in these key Salesforce administration areas</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Skill 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-lg transition" data-aos="fade-up">
+                    <div class="text-blue-600 mb-4">
+                        <i data-feather="users" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">User Administration</h3>
+                    <p class="text-gray-600">Managing user profiles, permission sets, and roles to ensure appropriate access levels across the organization.</p>
+                </div>
+                <!-- Skill 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-lg transition" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-blue-600 mb-4">
+                        <i data-feather="database" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Data Management</h3>
+                    <p class="text-gray-600">Importing, exporting, and maintaining data quality through validation rules and duplicate management.</p>
+                </div>
+                <!-- Skill 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-lg transition" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-blue-600 mb-4">
+                        <i data-feather="refresh-cw" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Workflow Automation</h3>
+                    <p class="text-gray-600">Creating process builders, flows, and approval processes to streamline business operations.</p>
+                </div>
+                <!-- Skill 4 -->
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-lg transition" data-aos="fade-up">
+                    <div class="text-blue-600 mb-4">
+                        <i data-feather="bar-chart-2" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Reporting & Dashboards</h3>
+                    <p class="text-gray-600">Developing custom reports and dashboards to provide actionable business insights.</p>
+                </div>
+                <!-- Skill 5 -->
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-lg transition" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-blue-600 mb-4">
+                        <i data-feather="shield" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Security Settings</h3>
+                    <p class="text-gray-600">Configuring org-wide defaults, sharing rules, and field-level security to protect sensitive data.</p>
+                </div>
+                <!-- Skill 6 -->
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-lg transition" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-blue-600 mb-4">
+                        <i data-feather="settings" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">System Configuration</h3>
+                    <p class="text-gray-600">Customizing objects, fields, page layouts, and lightning record pages to meet business requirements.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4" data-aos="fade-up">My Projects</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto mb-6" data-aos="fade-up"></div>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto" data-aos="fade-up">Here are some of my Salesforce projects (placeholders for future work)</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="project-card bg-white rounded-xl overflow-hidden shadow-md transition duration-300" data-aos="fade-up">
+                    <div class="h-48 bg-gray-200 flex items-center justify-center">
+                        <i data-feather="folder" class="w-16 h-16 text-gray-400"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Project Coming Soon</h3>
+                        <p class="text-gray-600 mb-4">Salesforce implementation project details will be added here.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-blue-100 text-blue-800 text-xs px-3 py-1 rounded-full">Salesforce</span>
+                            <span class="bg-blue-100 text-blue-800 text-xs px-3 py-1 rounded-full">Admin</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card bg-white rounded-xl overflow-hidden shadow-md transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="h-48 bg-gray-200 flex items-center justify-center">
+                        <i data-feather="folder" class="w-16 h-16 text-gray-400"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Project Coming Soon</h3>
+                        <p class="text-gray-600 mb-4">Salesforce automation project details will be added here.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-blue-100 text-blue-800 text-xs px-3 py-1 rounded-full">Automation</span>
+                            <span class="bg-blue-100 text-blue-800 text-xs px-3 py-1 rounded-full">Flows</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card bg-white rounded-xl overflow-hidden shadow-md transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="h-48 bg-gray-200 flex items-center justify-center">
+                        <i data-feather="folder" class="w-16 h-16 text-gray-400"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Project Coming Soon</h3>
+                        <p class="text-gray-600 mb-4">Salesforce reporting project details will be added here.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-blue-100 text-blue-800 text-xs px-3 py-1 rounded-full">Reports</span>
+                            <span class="bg-blue-100 text-blue-800 text-xs px-3 py-1 rounded-full">Dashboards</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4" data-aos="fade-up">Get In Touch</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto mb-6" data-aos="fade-up"></div>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto" data-aos="fade-up">I'm currently looking for new opportunities. Feel free to reach out!</p>
+            </div>
+            <div class="md:flex">
+                <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                    <div class="bg-white p-8 rounded-xl shadow-md">
+                        <h3 class="text-xl font-semibold mb-6">Contact Information</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <div class="text-blue-600 mr-4 mt-1">
+                                    <i data-feather="mail" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium text-gray-900">Email</h4>
+                                    <p class="text-gray-600">siya.mandleleni@example.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="text-blue-600 mr-4 mt-1">
+                                    <i data-feather="linkedin" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium text-gray-900">LinkedIn</h4>
+                                    <p class="text-gray-600">linkedin.com/in/siyamandleleni</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="text-blue-600 mr-4 mt-1">
+                                    <i data-feather="phone" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium text-gray-900">Phone</h4>
+                                    <p class="text-gray-600">+27 600 000 000</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2 md:pl-12" data-aos="fade-left">
+                    <form class="bg-white p-8 rounded-xl shadow-md space-y-4">
+                        <h3 class="text-xl font-semibold mb-6">Send a Message</h3>
+                        <div>
+                            <label class="block text-gray-700 mb-2">Name</label>
+                            <input type="text" class="w-full border border-gray-300 px-4 py-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 mb-2">Email</label>
+                            <input type="email" class="w-full border border-gray-300 px-4 py-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 mb-2">Message</label>
+                            <textarea class="w-full border border-gray-300 px-4 py-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600"></textarea>
+                        </div>
+                        <button class="bg-blue-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-blue-700 transition">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        feather.replace();
+        AOS.init({ duration: 1000 });
+
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
